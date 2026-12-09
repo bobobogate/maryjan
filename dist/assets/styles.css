@@ -520,3 +520,13 @@ footer p:last-child { text-align: right; }
 }
 .announce h2 { font-size: clamp(2rem, 3.2vw, 3rem); }
 .announce h2 em { display: block; margin-left: 0; }
+
+/* 跨年祝福工作坊（兩個公告上下相接） */
+.announce + .announce { padding-top: 40px; }
+.announce h2 em { font-size: .55em; letter-spacing: .08em; margin-top: .4rem; }
+#course-now h2 em { font-size: 1em; margin-top: 0; }
+.announce-list { margin: 0; padding-left: 1.1rem; display: grid; gap: .3rem; }
+.announce-list li::marker { color: var(--sun); }
+.announce-note { margin: 0; color: rgba(255,253,248,.85); font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+.announce-teacher .announce-small { font-size: .8rem; }
+.announce-info dl div.announce-stack { grid-template-columns: 1fr; gap: .45rem; }
