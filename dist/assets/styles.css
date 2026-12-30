@@ -530,3 +530,12 @@ footer p:last-child { text-align: right; }
 .announce-note { margin: 0; color: rgba(255,253,248,.85); font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
 .announce-teacher .announce-small { font-size: .8rem; }
 .announce-info dl div.announce-stack { grid-template-columns: 1fr; gap: .45rem; }
+
+/* 無海報的公告區塊 */
+.announce.announce-noposter .announce-card { grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr); }
+.announce.announce-noposter .announce-info { grid-column: auto; }
+@media (max-width: 900px) {
+  .announce.announce-noposter .announce-card { grid-template-columns: 1fr; }
+}
+.announce-subhead { margin: 1.6rem 0 .8rem; color: var(--sun); font-size: .95rem; font-weight: 700; letter-spacing: .1em; }
+.announce-copy .announce-lessons { gap: .5rem; color: var(--white); font-family: var(--serif); font-size: 1.05rem; }
